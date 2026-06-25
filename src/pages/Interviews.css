@@ -1,0 +1,103 @@
+.interviews-hero {
+  background: var(--color-mint);
+  border-bottom-color: #80c8a8;
+}
+
+.interviews-hero__sub {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-top: 0.5rem;
+}
+
+.interviews-grid {
+  padding: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.interview-card {
+  display: flex;
+  background: var(--color-white);
+  border: 2px solid var(--color-border);
+  border-radius: var(--border-radius-card);
+  box-shadow: 3px 3px 0 var(--color-border);
+  overflow: hidden;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.interview-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--color-border);
+}
+
+.interview-card__cover {
+  width: 140px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 2px solid var(--color-border);
+}
+
+.interview-card__initials {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.1em;
+}
+
+.interview-card__body {
+  padding: 1.25rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.interview-card__date {
+  font-family: var(--font-display);
+  font-size: 0.45rem;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.interview-card__title {
+  font-family: var(--font-retro);
+  font-size: 1.5rem;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.interview-card__excerpt {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  flex: 1;
+}
+
+.interview-card__link {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-top: 0.25rem;
+  transition: color var(--transition-fast);
+}
+
+.interview-card__link:hover {
+  color: var(--color-accent-dark);
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .interview-card {
+    flex-direction: column;
+  }
+  .interview-card__cover {
+    width: 100%;
+    height: 120px;
+    border-right: none;
+    border-bottom: 2px solid var(--color-border);
+  }
+}

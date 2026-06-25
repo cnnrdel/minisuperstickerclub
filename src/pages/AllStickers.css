@@ -1,0 +1,37 @@
+.collection-hero {
+  background: var(--color-pink-light);
+  border-bottom: 2px solid var(--color-border);
+  padding: 2rem var(--page-padding);
+  text-align: center;
+}
+
+.collection-hero__title {
+  font-family: var(--font-retro);
+  font-size: 2.5rem;
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.collection-hero__subtitle {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.all-stickers-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.all-stickers-main {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .all-stickers-layout {
+    flex-direction: column;
+  }
+}

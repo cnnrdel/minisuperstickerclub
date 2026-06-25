@@ -1,0 +1,69 @@
+.our-house-hero {
+  background: linear-gradient(160deg, var(--color-lavender) 0%, var(--color-pink-light) 100%);
+  border-bottom-color: #c8b0e0;
+}
+
+.our-house-sub {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-top: 0.5rem;
+}
+
+.our-house-content {
+  padding: 3rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.our-house-frame {
+  width: 100%;
+  max-width: 560px;
+  border: 3px solid var(--color-text);
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 var(--color-border-dark);
+  background: var(--color-cream);
+  overflow: hidden;
+}
+
+.our-house-room {
+  position: relative;
+  min-height: 320px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, var(--color-blue-pale) 0%, var(--color-cream) 60%);
+}
+
+.room-element {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 3s ease-in-out infinite;
+  cursor: default;
+  user-select: none;
+}
+
+.room-window  { top: 10%; left: 10%; animation-delay: 0s; }
+.room-plant   { top: 60%; left: 5%; font-size: 1.5rem; animation-delay: 0.5s; }
+.room-cat     { top: 55%; right: 12%; animation-delay: 1s; }
+.room-lamp    { top: 15%; right: 10%; animation-delay: 0.7s; }
+.room-book    { top: 65%; left: 40%; font-size: 1.5rem; animation-delay: 1.5s; }
+.room-star    { top: 20%; left: 45%; font-size: 1.5rem; color: var(--color-accent); animation: sparkle 2s ease-in-out infinite; animation-delay: 0.3s; }
+
+.room-text {
+  font-family: var(--font-retro);
+  font-size: 2rem;
+  color: var(--color-text);
+  position: relative;
+  z-index: 1;
+}
+
+.our-house-desc {
+  max-width: 480px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}

@@ -1,0 +1,24 @@
+.os-sort {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.os-sort__label {
+  font-size: 0.68rem;
+  color: var(--os-text-muted);
+}
+
+.os-sort__select {
+  font-family: var(--font-system);
+  font-size: 0.72rem;
+  color: var(--os-text);
+  background: var(--os-panel);
+  border: 1px solid var(--os-border);
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.os-sort__select:focus {
+  outline: 1px solid #0066cc;
+}

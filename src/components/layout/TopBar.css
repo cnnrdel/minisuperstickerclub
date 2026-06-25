@@ -1,0 +1,90 @@
+.os-topbar {
+  height: var(--topbar-height);
+  background: var(--os-desktop);
+  border-bottom: 1px solid var(--os-border);
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 200;
+}
+
+.os-topbar__logo {
+  width: var(--topbar-height);
+  height: var(--topbar-height);
+  background: var(--os-logo-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: white;
+  flex-shrink: 0;
+  transition: background 0.1s;
+}
+
+.os-topbar__logo:hover {
+  background: #00aa00;
+}
+
+.os-topbar__spacer {
+  flex: 1;
+}
+
+.os-topbar__actions {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+}
+
+.os-topbar__btn {
+  width: var(--topbar-height);
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--os-text);
+  transition: background 0.1s;
+  border-left: 1px solid var(--os-border-light);
+}
+
+.os-topbar__btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* Dropdown */
+.os-topbar__menu-wrap {
+  position: relative;
+}
+
+.os-topbar__dropdown {
+  position: absolute;
+  top: calc(100% + 1px);
+  right: 0;
+  width: 200px;
+  background: var(--os-window);
+  border: 1px solid var(--os-border);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 300;
+  padding: 0.25rem 0;
+}
+
+.os-dropdown__section {
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--os-text-muted);
+  padding: 0.5rem 0.75rem 0.2rem;
+  text-transform: uppercase;
+}
+
+.os-dropdown__link {
+  display: block;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.8rem;
+  color: var(--os-text);
+  transition: background 0.1s;
+}
+
+.os-dropdown__link:hover {
+  background: var(--os-selection);
+}

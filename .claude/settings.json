@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5174/)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(chromium-cli --session mssc)",
+      "Bash(node -e ' *)",
+      "Read(//tmp/**)",
+      "Read(//private/tmp/**)",
+      "WebFetch(domain:minisupersticker.club)",
+      "Bash(pkill -f \"vite\")"
+    ]
+  }
+}

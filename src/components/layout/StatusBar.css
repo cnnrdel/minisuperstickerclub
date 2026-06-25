@@ -1,0 +1,13 @@
+.os-statusbar {
+  height: var(--statusbar-height);
+  background: var(--os-statusbar);
+  color: var(--os-statusbar-text);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.75rem;
+  flex-shrink: 0;
+  letter-spacing: 0.03em;
+}

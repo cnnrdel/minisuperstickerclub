@@ -1,0 +1,56 @@
+export const webTools = [
+  {
+    name: 'Are.na',
+    url: 'https://www.are.na',
+    description: 'Save content, create collections and connect ideas. Privately or with other people.',
+  },
+  {
+    name: 'Bear Blog',
+    url: 'https://bearblog.dev',
+    description: 'Hyper-minimal & customizable blogging platform.',
+  },
+  {
+    name: 'Carrd',
+    url: 'https://carrd.co',
+    description: 'Simple, free, fully responsive one-page sites for pretty much anything.',
+  },
+  {
+    name: 'Neocities',
+    url: 'https://neocities.org',
+    description: 'Web hosting service focused on recreating the personalized, creative spirit of early web design.',
+  },
+  {
+    name: 'Status Cafe',
+    url: 'https://status.cafe',
+    description: 'A customizable page for sharing short text status updates.',
+  },
+];
+
+export const creatorLinks = [
+  { name: 'Chibuyum', role: '2D Animator / Character Designer', location: 'USA', url: 'https://chibuyum.com' },
+  { name: 'Christy Frisby', role: 'Artist', location: 'USA', url: '#' },
+  { name: 'Daimon Xanthopoulos', role: 'Artist', location: 'Greece', url: '#' },
+  { name: 'Eli Conley', role: 'Musician', location: 'USA', url: '#' },
+  { name: 'Elmelawy', role: 'Illustrator', location: 'Egypt', url: '#' },
+  { name: 'GOGO!project', role: 'Artist', location: 'Japan', url: '#' },
+  { name: 'Grace Miceli', role: 'Artist / Designer', location: 'USA', url: 'https://artbabygirl.com' },
+  { name: 'Harmony Korine', role: 'Filmmaker / Artist', location: 'USA', url: '#' },
+  { name: 'Huxian', role: 'Artist', location: 'China', url: '#' },
+  { name: 'Inês Honrado', role: 'Artist', location: 'Portugal', url: '#' },
+  { name: 'Jenn Liv', role: 'Illustrator', location: 'USA', url: '#' },
+  { name: 'Konpeito Basket', role: 'Sticker Shop', location: 'USA', url: '#' },
+  { name: 'Laura Bevon', role: 'Artist', location: 'France', url: '#' },
+  { name: 'MILKBBI', role: 'Artist / miniSUPER Creator', location: 'USA', url: 'https://milkbbi.com' },
+  { name: 'Minipete', role: 'Artist', location: 'Australia', url: '#' },
+  { name: 'Monanbear', role: 'Artist', location: 'Japan', url: '#' },
+  { name: 'Omoi Zakka Shop', role: 'Japanese Goods Shop', location: 'USA', url: '#' },
+  { name: 'Omochialien', role: 'Artist', location: 'Japan', url: '#' },
+  { name: 'Otokonokoto', role: 'Artist', location: 'Japan', url: '#' },
+  { name: 'Serena Wong', role: 'Graphic Designer', location: 'USA', url: '#' },
+  { name: 'Takayo Akiyama', role: 'Illustrator', location: 'Japan', url: '#' },
+  { name: 'Toutoune Gallery', role: 'Art Gallery', location: 'France', url: '#' },
+  { name: 'UOU___CUTE', role: 'Artist', location: 'Korea', url: '#' },
+  { name: 'Yaeji', role: 'Producer / Singer / DJ', location: 'USA', url: 'https://yaeji.com' },
+  { name: 'Yue Wu', role: 'Artist', location: 'Canada', url: '#' },
+  { name: 'Zine Scene', role: 'Zine Distro', location: 'USA', url: '#' },
+];

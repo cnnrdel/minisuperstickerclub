@@ -1,0 +1,41 @@
+.announcement-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--color-pink-deep);
+  color: var(--color-white);
+  height: var(--banner-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 2px solid var(--color-pink-dark);
+}
+
+.announcement-marquee {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.announcement-marquee span {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  animation: marquee 30s linear infinite;
+}
+
+.announcement-close {
+  flex-shrink: 0;
+  padding: 0 0.75rem;
+  color: var(--color-white);
+  font-size: 0.875rem;
+  opacity: 0.8;
+  transition: opacity var(--transition-fast);
+  cursor: pointer;
+}
+
+.announcement-close:hover {
+  opacity: 1;
+}

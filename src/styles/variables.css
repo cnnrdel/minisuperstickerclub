@@ -1,0 +1,31 @@
+:root {
+  /* OS color palette */
+  --os-desktop: #c4c4c4;
+  --os-sidebar: #d0d0d0;
+  --os-panel: #e8e8e8;
+  --os-window: #f0f0f0;
+  --os-border: #888888;
+  --os-border-light: #aaaaaa;
+  --os-statusbar: #1c1c1c;
+  --os-statusbar-text: #d0d0d0;
+  --os-logo-green: #00cc00;
+  --os-text: #1a1a1a;
+  --os-text-muted: #555555;
+  --os-selection: rgba(0, 120, 200, 0.25);
+
+  /* Badge colors */
+  --badge-new: #006600;
+  --badge-restocked: #aa7700;
+  --badge-best: #006600;
+  --badge-sold: #aa0000;
+  --badge-sticker-bg: #ff3399;
+
+  /* Fonts */
+  --font-system: system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+
+  /* Layout */
+  --topbar-height: 44px;
+  --statusbar-height: 26px;
+  --sidebar-width: 260px;
+}

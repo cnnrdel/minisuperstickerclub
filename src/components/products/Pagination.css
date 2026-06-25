@@ -1,0 +1,34 @@
+.os-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.os-pagination__btn {
+  padding: 3px 9px;
+  font-family: var(--font-system);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--os-text);
+  background: var(--os-panel);
+  border: 1px solid var(--os-border);
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.os-pagination__btn:hover:not(:disabled) {
+  background: var(--os-window);
+}
+
+.os-pagination__btn--active {
+  background: var(--os-text);
+  color: white;
+  border-color: var(--os-text);
+}
+
+.os-pagination__btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
